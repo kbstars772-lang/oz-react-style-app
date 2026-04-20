@@ -1,0 +1,13 @@
+$color-primary: #4caf50;
+
+.btn {
+  background-color: $color-primary;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+
+  &:hover {
+    background-color: darken($color-primary, 10%);
+  }
+}
+
